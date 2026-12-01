@@ -13,11 +13,19 @@
 	<version>0.1.0-RC-SNAPSHOT</version>
 	<name>spring-gateway</name>
 	<description>API Gateway to Spring Boot Application using Eureka Service Discovery</description>
+	<scm>
+		<connection>scm:git:https://github.com/marcoshssilva/spring-gateway.git</connection>
+		<developerConnection>scm:git:ssh://git@github.com/marcoshssilva/spring-gateway.git</developerConnection>
+		<tag>HEAD</tag>
+		<url>https://github.com/marcoshssilva/spring-gateway</url>
+	</scm>
 	<properties>
 		<java.version>25</java.version>
 		<spring-cloud.version>2026.0.0</spring-cloud.version>
 		<jacoco.version>0.8.15</jacoco.version>
 		<jacoco.skip>false</jacoco.skip>
+		<sonar.organization>marcoshssilva</sonar.organization>
+		<sonar.projectKey>marcoshssilva_spring-gateway</sonar.projectKey>
 	</properties>
 	<dependencies>
 		<dependency>
